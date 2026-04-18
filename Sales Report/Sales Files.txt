@@ -1,3 +1,0 @@
-I added data to this file after first commit
-
-I addded new data here but not commited yet 
